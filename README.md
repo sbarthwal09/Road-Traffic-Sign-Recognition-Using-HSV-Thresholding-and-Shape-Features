@@ -2,6 +2,7 @@
 
 A classical computer vision project that detects and categorizes traffic signs in still images using HSV color thresholds and geometric features. It includes a Tkinter desktop interface, a reusable OpenCV detector, and a small annotated image set. No trained model is required.
 
+
 ## Requirements
 
 - Python 3.10 or newer, with Tkinter installed and a graphical desktop session for the GUI.
@@ -23,11 +24,6 @@ python gui.py
 
 The app automatically loads and processes `assets/testset/T01.jpg` if that file exists. To use another image, click **Open image**, select a JPEG, PNG, or BMP, and click **Run detection**. The output shows bounding boxes and labels; the log shows up to five detections with their color, shape, confidence, and dimensions. Click **Save result** to save the annotated image as JPEG or PNG.
 
-You can also load and process a specific image at startup:
-
-```powershell
-python gui.py --image path/to/image.jpg
-```
 
 ## How it works
 
@@ -50,6 +46,7 @@ python assets/evaluate.py
 
 The script reads the 20 cases and ground-truth categories in `assets/testset.json`, prints expected and detected categories and processing times, and writes annotated images to `assets/results/` and detailed records to `assets/results.json`. It reports mean runtime but does not calculate precision or recall. Running it again overwrites those output files. The metadata also contains the source, credit, and license information for each sample image.
 
+
 ## Project files
 
 - `tsr.py` — detection pipeline, configuration, data classes, and annotation helper.
@@ -57,3 +54,8 @@ The script reads the 20 cases and ground-truth categories in `assets/testset.jso
 - `assets/evaluate.py` — batch evaluation and output generation.
 - `assets/testset.json` and `assets/testset/` — sample metadata and images.
 - `requirements.txt` — Python dependencies.
+
+
+## Result
+
+![alt text](image.png)
