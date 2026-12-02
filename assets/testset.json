@@ -1,0 +1,298 @@
+[
+ {
+  "id": "T01",
+  "source_index": 94,
+  "description": "Speed-limit sign on a residential road",
+  "ground_truth": [
+   {
+    "category": "speed",
+    "label": "Speed limit 30"
+   }
+  ],
+  "file": "assets/testset/T01.jpg",
+  "credit": "UK 30 speed Limit Sign - geograph.org.uk - 5094584.jpg",
+  "license": "CC BY-SA 2.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/UK_30_speed_Limit_Sign_-_geograph.org.uk_-_5094584.jpg"
+ },
+ {
+  "id": "T02",
+  "source_index": 0,
+  "description": "No-entry sign on a boundary wall",
+  "ground_truth": [
+   {
+    "category": "noentry",
+    "label": "No entry"
+   }
+  ],
+  "file": "assets/testset/T02.jpg",
+  "credit": "\"No entry\" sign, Bangor - geograph.org.uk - 2715917.jpg",
+  "license": "CC BY-SA 2.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/%22No_entry%22_sign%2C_Bangor_-_geograph.org.uk_-_2715917.jpg"
+ },
+ {
+  "id": "T03",
+  "source_index": 57,
+  "description": "No-entry sign with an exemption plate",
+  "ground_truth": [
+   {
+    "category": "noentry",
+    "label": "No entry"
+   }
+  ],
+  "file": "assets/testset/T03.jpg",
+  "credit": "No Entry Sign - geograph.org.uk - 5116430.jpg",
+  "license": "CC BY-SA 2.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/No_Entry_Sign_-_geograph.org.uk_-_5116430.jpg/1280px-No_Entry_Sign_-_geograph.org.uk_-_5116430.jpg"
+ },
+ {
+  "id": "T04",
+  "source_index": 4,
+  "description": "No-entry sign beside an advertisement",
+  "ground_truth": [
+   {
+    "category": "noentry",
+    "label": "No entry"
+   }
+  ],
+  "file": "assets/testset/T04.jpg",
+  "credit": "Belgian traffic sign C1 + M5 + F4b.jpg",
+  "license": "CC BY-SA 4.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Belgian_traffic_sign_C1_%2B_M5_%2B_F4b.jpg/1280px-Belgian_traffic_sign_C1_%2B_M5_%2B_F4b.jpg"
+ },
+ {
+  "id": "T05",
+  "source_index": 6,
+  "description": "Stop sign in daylight",
+  "ground_truth": [
+   {
+    "category": "stop",
+    "label": "Stop"
+   }
+  ],
+  "file": "assets/testset/T05.jpg",
+  "credit": "Bilingual stop sign, Pain Court, Ontario, 2026-05-17 01.jpg",
+  "license": "CC BY-SA 4.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bilingual_stop_sign%2C_Pain_Court%2C_Ontario%2C_2026-05-17_01.jpg/1280px-Bilingual_stop_sign%2C_Pain_Court%2C_Ontario%2C_2026-05-17_01.jpg"
+ },
+ {
+  "id": "T06",
+  "source_index": 86,
+  "description": "Stop sign at a street junction",
+  "ground_truth": [
+   {
+    "category": "stop",
+    "label": "Stop"
+   }
+  ],
+  "file": "assets/testset/T06.jpg",
+  "credit": "Stop sign at the junction of Meadows Boulevard and Bishopstoke Lane, Toronto, Canada - 20110818.jpg",
+  "license": "CC BY-SA 3.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Stop_sign_at_the_junction_of_Meadows_Boulevard_and_Bishopstoke_Lane%2C_Toronto%2C_Canada_-_20110818.jpg/1280px-Stop_sign_at_the_junction_of_Meadows_Boulevard_and_Bishopstoke_Lane%2C_Toronto%2C_Canada_-_20110818.jpg"
+ },
+ {
+  "id": "T07",
+  "source_index": 83,
+  "description": "Stop and pedestrian-crossing signs together",
+  "ground_truth": [
+   {
+    "category": "stop",
+    "label": "Stop"
+   },
+   {
+    "category": "warning",
+    "label": "Pedestrian crossing"
+   }
+  ],
+  "file": "assets/testset/T07.jpg",
+  "credit": "Singapore Traffic-signs Regulatory-sign-Warning-sign-01.jpg",
+  "license": "CC BY-SA 3.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Singapore_Traffic-signs_Regulatory-sign-Warning-sign-01.jpg/1280px-Singapore_Traffic-signs_Regulatory-sign-Warning-sign-01.jpg"
+ },
+ {
+  "id": "T08",
+  "source_index": 31,
+  "description": "Yellow diamond winding-road sign",
+  "ground_truth": [
+   {
+    "category": "warning",
+    "label": "Winding road"
+   }
+  ],
+  "file": "assets/testset/T08.jpg",
+  "credit": "Indonesia Traffic-signs Warning-sign-04a.jpg",
+  "license": "CC BY-SA 3.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Indonesia_Traffic-signs_Warning-sign-04a.jpg/1280px-Indonesia_Traffic-signs_Warning-sign-04a.jpg"
+ },
+ {
+  "id": "T09",
+  "source_index": 42,
+  "description": "Yellow diamond road-narrows sign",
+  "ground_truth": [
+   {
+    "category": "warning",
+    "label": "Road narrows"
+   }
+  ],
+  "file": "assets/testset/T09.jpg",
+  "credit": "Malaysia Traffic-signs Warning-sign-05.jpg",
+  "license": "CC BY-SA 3.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Malaysia_Traffic-signs_Warning-sign-05.jpg/1280px-Malaysia_Traffic-signs_Warning-sign-05.jpg"
+ },
+ {
+  "id": "T10",
+  "source_index": 89,
+  "description": "Red triangle uneven-road sign",
+  "ground_truth": [
+   {
+    "category": "warning",
+    "label": "Uneven road"
+   }
+  ],
+  "file": "assets/testset/T10.jpg",
+  "credit": "Taiwan Traffic-signs Warning-Signs-02.jpg",
+  "license": "CC BY-SA 3.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Taiwan_Traffic-signs_Warning-Signs-02.jpg/1280px-Taiwan_Traffic-signs_Warning-Signs-02.jpg"
+ },
+ {
+  "id": "T11",
+  "source_index": 79,
+  "description": "Two warning triangles on one pole",
+  "ground_truth": [
+   {
+    "category": "warning",
+    "label": "Series of curves"
+   },
+   {
+    "category": "warning",
+    "label": "Soft verge"
+   }
+  ],
+  "file": "assets/testset/T11.jpg",
+  "credit": "Series of curves and Soft or low verges road signs in Italy.jpg",
+  "license": "CC BY-SA 4.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Series_of_curves_and_Soft_or_low_verges_road_signs_in_Italy.jpg/1280px-Series_of_curves_and_Soft_or_low_verges_road_signs_in_Italy.jpg"
+ },
+ {
+  "id": "T12",
+  "source_index": 69,
+  "description": "Warning triangle partly covered by a finger",
+  "ground_truth": [
+   {
+    "category": "warning",
+    "label": "Series of curves"
+   }
+  ],
+  "file": "assets/testset/T12.jpg",
+  "credit": "Reduce speed multiple curve warning road sign 2.jpg",
+  "license": "CC BY 4.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Reduce_speed_multiple_curve_warning_road_sign_2.jpg/1280px-Reduce_speed_multiple_curve_warning_road_sign_2.jpg"
+ },
+ {
+  "id": "T13",
+  "source_index": 60,
+  "description": "Blue parking information sign",
+  "ground_truth": [
+   {
+    "category": "information",
+    "label": "Parking"
+   }
+  ],
+  "file": "assets/testset/T13.jpg",
+  "credit": "Parking street sign at Klijānu street.jpg",
+  "license": "CC BY-SA 4.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Parking_street_sign_at_Klij%C4%81nu_street.jpg/1280px-Parking_street_sign_at_Klij%C4%81nu_street.jpg"
+ },
+ {
+  "id": "T14",
+  "source_index": 92,
+  "description": "Warning triangle and blue direction plate",
+  "ground_truth": [
+   {
+    "category": "warning",
+    "label": "Pedestrian crossing"
+   },
+   {
+    "category": "information",
+    "label": "Direction plate"
+   }
+  ],
+  "file": "assets/testset/T14.jpg",
+  "credit": "Tirtol, Odisha, India - panoramio.jpg",
+  "license": "CC BY 3.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Tirtol%2C_Odisha%2C_India_-_panoramio.jpg/1280px-Tirtol%2C_Odisha%2C_India_-_panoramio.jpg"
+ },
+ {
+  "id": "T15",
+  "source_index": 51,
+  "description": "Two temporary stop signs at roadworks",
+  "ground_truth": [
+   {
+    "category": "stop",
+    "label": "Stop"
+   },
+   {
+    "category": "stop",
+    "label": "Stop"
+   }
+  ],
+  "file": "assets/testset/T15.jpg",
+  "credit": "Multiple 'Stop' signs - geograph.org.uk - 7160042.jpg",
+  "license": "CC BY-SA 2.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Multiple_%27Stop%27_signs_-_geograph.org.uk_-_7160042.jpg/1280px-Multiple_%27Stop%27_signs_-_geograph.org.uk_-_7160042.jpg"
+ },
+ {
+  "id": "T16",
+  "source_index": 93,
+  "description": "Warning sign in congested traffic",
+  "ground_truth": [
+   {
+    "category": "warning",
+    "label": "Warning sign"
+   }
+  ],
+  "file": "assets/testset/T16.jpg",
+  "credit": "Traffic jam.jpg",
+  "license": "CC BY-SA 3.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Traffic_jam.jpg/1280px-Traffic_jam.jpg"
+ },
+ {
+  "id": "T17",
+  "source_index": 3,
+  "description": "Illuminated street at night (no target sign)",
+  "ground_truth": [],
+  "file": "assets/testset/T17.jpg",
+  "credit": "2015-03-15 23 45 33 Illuminated overhead sign on a traffic light displaying \"12th Street\" at night at the intersection of Idaho Street (Interstate 80 Business) and 12th Street in Elko, Nevada.JPG",
+  "license": "CC BY-SA 4.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2015-03-15_23_45_33_Illuminated_overhead_sign_on_a_traffic_light_displaying_%2212th_Street%22_at_night_at_the_intersection_of_Idaho_Street_%28Interstate_80_Business%29_and_12th_Street_in_Elko%2C_Nevada.JPG/1280px-thumbnail.jpg"
+ },
+ {
+  "id": "T18",
+  "source_index": 58,
+  "description": "Storm-damaged building (negative scene)",
+  "ground_truth": [],
+  "file": "assets/testset/T18.jpg",
+  "credit": "No Parking Sign, Rickard Street - geograph.org.uk - 5154646.jpg",
+  "license": "CC BY-SA 2.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/No_Parking_Sign%2C_Rickard_Street_-_geograph.org.uk_-_5154646.jpg"
+ },
+ {
+  "id": "T19",
+  "source_index": 88,
+  "description": "Dense Indian street scene (negative scene)",
+  "ground_truth": [],
+  "file": "assets/testset/T19.jpg",
+  "credit": "Street in Varanasi (3428439150).jpg",
+  "license": "CC BY-SA 2.0",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Street_in_Varanasi_%283428439150%29.jpg/1280px-Street_in_Varanasi_%283428439150%29.jpg"
+ },
+ {
+  "id": "T20",
+  "source_index": 52,
+  "description": "Farm information board in woodland (negative scene)",
+  "ground_truth": [],
+  "file": "assets/testset/T20.jpg",
+  "credit": "Multiple Signs - geograph.org.uk - 7923529.jpg",
+  "license": "CC BY-SA 2.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Multiple_Signs_-_geograph.org.uk_-_7923529.jpg"
+ }
+]
